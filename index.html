@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Iván Osses Hair Studio | Peluquería en Algete</title>
-<meta name="description" content="Iván Osses Hair Studio, peluquería en C. los Pazos 2, Algete. Cortes, rizos, color y cuidado del cabello con asesoría personalizada. 5,0★ con 25 reseñas en Google.">
+<meta name="description" content="Iván Osses Hair Studio, peluquería en C. los Pazos 2, Algete. Balayage, rubios, color, cortes curly, bob y pixie y spa capilar con asesoría personalizada. 5,0★ con 25 reseñas en Google.">
 <meta name="theme-color" content="#f7efe9">
 <meta property="og:title" content="Iván Osses Hair Studio · Algete">
-<meta property="og:description" content="Iván Osses Hair Studio, peluquería en C. los Pazos 2, Algete. Cortes, rizos, color y cuidado del cabello con asesoría personalizada. 5,0★ con 25 reseñas en Google.">
-<meta property="og:image" content="maps_05.jpg">
+<meta property="og:description" content="Iván Osses Hair Studio, peluquería en C. los Pazos 2, Algete. Balayage, rubios, color, cortes curly, bob y pixie y spa capilar con asesoría personalizada. 5,0★ con 25 reseñas en Google.">
+<meta property="og:image" content="trabajo-11.jpg">
 <link rel="icon" href="maps_01.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -110,13 +110,16 @@
   .s-card p{font-size:.88rem;color:var(--soft);margin:0;}
   .s-note{text-align:center;color:var(--soft);font-size:.92rem;margin-top:36px;position:relative;z-index:1;}
 
-  .g-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:360px;gap:18px;position:relative;z-index:1;}
-  .g-grid figure{border-radius:var(--radius);overflow:hidden;cursor:zoom-in;position:relative;}
-  .g-grid figure:nth-child(2){border-radius:999px 999px var(--radius) var(--radius);}
-  .g-grid figure.tall{grid-row:span 2;}
-  .g-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
-  .g-grid figure:hover img{transform:scale(1.05);}
-  .lightbox{display:none;position:fixed;inset:0;z-index:300;background:rgba(74,50,54,.92);align-items:center;justify-content:center;padding:24px;cursor:zoom-out;}
+  .g-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-20px 0 40px;position:relative;z-index:1;}
+  .g-filters button{padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mauve);transition:background .3s,color .3s,border-color .3s;}
+  .g-filters button:hover{border-color:var(--rose);} .g-filters button.on{background:var(--mauve);border-color:var(--mauve);color:var(--cream);}
+  .g-grid{columns:3;column-gap:18px;position:relative;z-index:1;}
+  .g-grid figure{break-inside:avoid;margin-bottom:18px;border-radius:var(--radius);overflow:hidden;cursor:zoom-in;position:relative;box-shadow:0 20px 40px -34px rgba(91,58,63,.6);}
+  .g-grid figure.hide{display:none;}
+  .g-grid img{width:100%;height:auto;transition:transform .6s;}
+  .g-grid figure:hover img{transform:scale(1.04);}
+  .lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:1.6rem;display:grid;place-items:center;cursor:pointer;}
+  .lb-btn:hover{background:rgba(255,255,255,.28);} .lb-prev{left:18px;} .lb-next{right:18px;}  .lightbox{display:none;position:fixed;inset:0;z-index:300;background:rgba(74,50,54,.92);align-items:center;justify-content:center;padding:24px;cursor:zoom-out;}
   .lightbox.open{display:flex;} .lightbox img{max-height:90vh;border-radius:var(--radius);}
 
   .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative;z-index:1;}
@@ -168,7 +171,7 @@
     .about-media{max-width:460px;margin-inline:auto;width:100%;}
     .badge{right:0;width:110px;height:110px;}
     .s-grid{grid-template-columns:repeat(2,1fr);}
-    .g-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:240px;}
+    .g-grid{columns:2;}
     .t-grid{grid-template-columns:1fr;}
     .stats .grid{grid-template-columns:repeat(2,1fr);}
   }
@@ -179,7 +182,7 @@
     .c-actions{grid-template-columns:1fr;}
     .logo-sub{display:none;}
     .s-grid{grid-template-columns:1fr;}
-    .g-grid{grid-template-columns:1fr;grid-auto-rows:280px;}
+    .g-grid{columns:2;column-gap:12px;} .g-grid figure{margin-bottom:12px;}
   }
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.hero-bg img{animation:none;transform:none}}
 </style>
@@ -193,9 +196,9 @@
       <span class="logo-txt"><span class="logo-mark">Iván Osses <span>Hair Studio</span></span><span class="logo-sub">Peluquería · Algete</span></span>
     </a>
     <ul class="nav-links" id="nav-links">
-      <li><a href="#nosotros">Nosotras</a></li>
+      <li><a href="#nosotros">El estudio</a></li>
       <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#trabajos">El salón</a></li>
+      <li><a href="#trabajos">Trabajos</a></li>
       <li><a href="#opiniones">Opiniones</a></li>
       <li><a href="#contacto">Contacto</a></li>
       <li class="mobile-only"><a href="https://wa.me/34642723156?text=Hola!%20He%20visto%20vuestra%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20en%20Iv%C3%A1n%20Osses%20Hair%20Studio" class="btn btn-solid" target="_blank" rel="noopener">Pedir cita</a></li>
@@ -213,16 +216,16 @@
     <div class="hero-content">
       <span class="eyebrow reveal">Hair studio · Algete</span>
       <h1 class="hero-title reveal">Hace magia<br><em>en tu cabello.</em></h1>
-      <p class="hero-text reveal">Cortes, rizos, color y cuidado del cabello en la calle los Pazos. Iván te asesora de forma personalizada y te devuelve el brillo, la suavidad y la fuerza de tu pelo.</p>
+      <p class="hero-text reveal">Balayage, rubios y color hechos a mano, cortes curly, bob y pixie y spa capilar en la calle los Pazos. Iván te asesora de forma personalizada y te devuelve el brillo, la suavidad y la fuerza de tu pelo.</p>
       <div class="hero-actions reveal">
         <a href="https://wa.me/34642723156?text=Hola!%20He%20visto%20vuestra%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20en%20Iv%C3%A1n%20Osses%20Hair%20Studio" class="btn btn-solid" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c2.6 1 2.6.7 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3ZM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8Zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.2 23.8l6.3-1.6a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5Z"/></svg> Pedir cita</a>
-        <a class="btn btn-outline" href="#servicios">Ver servicios</a>
+        <a class="btn btn-outline" href="#trabajos">Ver trabajos</a>
       </div>
       <div class="hero-rating reveal"><span class="st">★★★★★</span><b>5,0</b> · 25 reseñas en Google</div>
     </div>
     <div class="hero-media reveal">
-      <div class="hero-bg" role="img" aria-label="Rizos largos en Iván Osses Hair Studio"><img src="maps_05.jpg" alt=""></div>
-      <div class="hero-small"><img src="maps_02.jpg" alt=""></div>
+      <div class="hero-bg" role="img" aria-label="Balayage de Iván Osses Hair Studio"><img src="trabajo-11.jpg" alt=""></div>
+      <div class="hero-small"><img src="trabajo-07.jpg" alt="" style="object-position:center 60%"></div>
     </div>
   </div>
 </section>
@@ -230,9 +233,9 @@
 <div class="stats">
   <div class="container grid">
     <div><b>5,0★</b><span>25 reseñas en Google</span></div>
-    <div><b>Rizos</b><span>Definidos y sanos</span></div>
-    <div><b>Color</b><span>Rubios y mechas</span></div>
-    <div><b>Asesoría</b><span>Personalizada</span></div>
+    <div><b>Balayage</b><span>Mechas y rubios</span></div>
+    <div><b>Curly · Bob · Pixie</b><span>Cortes especialistas</span></div>
+    <div><b>Spa capilar</b><span>Hidratación y tricología</span></div>
   </div>
 </div>
 
@@ -240,13 +243,14 @@
   <div class="petal" style="width:420px;height:420px;right:-160px;top:40px"></div>
   <div class="container about-grid">
     <div class="about-media reveal">
-      <div class="img-main"><img src="maps_03.jpg" alt="Clienta con rizos de Iván Osses" loading="lazy"></div>
+      <div class="img-main"><img src="trabajo-05.jpg" alt="Clienta de Iván Osses con rubio y capas largas" loading="lazy" style="object-position:center 30%"></div>
       <div class="badge"><div class="num">5,0★</div><div class="lbl">25 reseñas</div></div>
     </div>
     <div class="about-text">
       <span class="eyebrow reveal">Nuestro estudio</span>
       <h2 class="title reveal">Tu pelo,<br><em>con brillo y fuerza.</em></h2>
       <p class="reveal">En <strong>Iván Osses Hair Studio</strong> cada clienta recibe una asesoría personalizada: Iván entiende lo que quieres y cuida tu pelo para que quede sano, suave y brillante.</p>
+      <p class="reveal">Somos especialistas en <strong>cortes curly, bob y pixie</strong>, en <strong>balayage, rubios y color</strong>, en tratamientos de hidratación, recuperación y moldeado, y en <strong>spa capilar y tricología</strong> aplicada al cuero cabelludo, con las mejores técnicas y productos.</p>
       <p class="reveal">Te esperamos en la <strong>calle los Pazos, 2</strong>, en Algete, de lunes a viernes hasta las 22:00 y los sábados por la mañana.</p>
       <div class="quote reveal">"Ha sido mi mejor corte de pelo en muchos años. ¡Sabe lo que hace y lo hace muy bien!"<cite>— Yolanda F., Google</cite></div>
       <div class="pillars">
@@ -262,15 +266,15 @@
     <div class="head center">
       <span class="eyebrow reveal">Servicios</span>
       <h2 class="title reveal">Para ti, <em>con mimo</em></h2>
-      <p class="lead reveal">Corte, rizos, color y cuidado del cabello.</p>
+      <p class="lead reveal">Color, cortes y cuidado del cabello, siempre con asesoría.</p>
     </div>
     <div class="s-grid">
-      <article class="s-card"><div class="ph"><img src="maps_02.jpg" alt="Corte" loading="lazy"></div><div class="tx"><h3>Corte</h3><p>Adaptado a ti.</p></div></article>
-      <article class="s-card"><div class="ph"><img src="maps_05.jpg" alt="Rizos" loading="lazy"></div><div class="tx"><h3>Rizos</h3><p>Definidos, con forma y sin encrespamiento.</p></div></article>
-      <article class="s-card"><div class="ph"><img src="maps_04.jpg" alt="Color y rubios" loading="lazy"></div><div class="tx"><h3>Color y rubios</h3><p>Mechas y tonos luminosos.</p></div></article>
-      <article class="s-card"><div class="ph"><img src="maps_03.jpg" alt="Tratamientos" loading="lazy"></div><div class="tx"><h3>Tratamientos</h3><p>Brillo, fuerza y suavidad.</p></div></article>
-      <article class="s-card"><div class="ph"><img src="maps_02.jpg" alt="Peinados" loading="lazy"></div><div class="tx"><h3>Peinados</h3><p>Ondas y volumen.</p></div></article>
-      <article class="s-card"><div class="ph"><img src="maps_01.jpg" alt="Asesoría" loading="lazy"></div><div class="tx"><h3>Asesoría</h3><p>Te decimos lo que mejor te queda.</p></div></article>
+      <article class="s-card"><div class="ph"><img src="trabajo-03.jpg" alt="Balayage" loading="lazy" style="object-position:center 40%"></div><div class="tx"><h3>Balayage y mechas</h3><p>Degradados naturales y luminosos, hechos a mano.</p></div></article>
+      <article class="s-card"><div class="ph"><img src="trabajo-10.jpg" alt="Rubio" loading="lazy" style="object-position:center 45%"></div><div class="tx"><h3>Rubios</h3><p>Rubios luminosos sin perder la salud del pelo.</p></div></article>
+      <article class="s-card"><div class="ph"><img src="trabajo-23.jpg" alt="Color" loading="lazy" style="object-position:center 45%"></div><div class="tx"><h3>Color</h3><p>Castaños, chocolates, cobrizos y tonos de fantasía.</p></div></article>
+      <article class="s-card"><div class="ph"><img src="maps_02.jpg" alt="Corte bob con rizos" loading="lazy"></div><div class="tx"><h3>Curly, bob y pixie</h3><p>Cortes pensados para tu textura y tu cara.</p></div></article>
+      <article class="s-card"><div class="ph"><img src="trabajo-29.jpg" alt="Pelo hidratado y con brillo" loading="lazy" style="object-position:center 40%"></div><div class="tx"><h3>Tratamientos</h3><p>Hidratación, recuperación y moldeado.</p></div></article>
+      <article class="s-card"><div class="ph"><img src="trabajo-31.jpg" alt="Pelo sano y brillante" loading="lazy" style="object-position:center 35%"></div><div class="tx"><h3>Spa capilar</h3><p>Tricología aplicada al cuero cabelludo.</p></div></article>
     </div>
     <p class="s-note reveal">Consulta precios y disponibilidad por WhatsApp o llamando al 642 72 31 56.</p>
   </div>
@@ -279,16 +283,35 @@
 <section class="section" id="trabajos">
   <div class="container">
     <div class="head center">
-      <span class="eyebrow reveal">El salón</span>
-      <h2 class="title reveal">Trabajos de <em>Iván</em></h2>
-      <p class="lead reveal">Algunos resultados de nuestras clientas.</p>
+      <span class="eyebrow reveal">Trabajos</span>
+      <h2 class="title reveal">Hecho por <em>Iván</em></h2>
+      <p class="lead reveal">Resultados reales de nuestras clientas. Pulsa en una foto para verla en grande.</p>
+    </div>
+    <div class="g-filters reveal" role="tablist">
+      <button class="on" data-f="todos">Todos</button><button data-f="balayage">Balayage</button><button data-f="rubios">Rubios</button><button data-f="color">Color</button><button data-f="rizos">Rizos</button>
     </div>
     <div class="g-grid">
-      <figure><img src="maps_05.jpg" alt="Rizos largos" loading="lazy"></figure>
-      <figure><img src="maps_02.jpg" alt="Bob ondulado" loading="lazy"></figure>
-      <figure><img src="maps_03.jpg" alt="Rizos con volumen" loading="lazy"></figure>
-      <figure><img src="maps_04.jpg" alt="Rubio luminoso" loading="lazy"></figure>
-      <figure><img src="maps_01.jpg" alt="Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-00.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-04.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="rubios"><img src="trabajo-20.jpg" alt="Rubio de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="color"><img src="trabajo-07.jpg" alt="Color de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-12.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="rubios"><img src="trabajo-06.jpg" alt="Rubio de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="color"><img src="trabajo-09.jpg" alt="Color de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="rizos"><img src="maps_05.jpg" alt="Rizos de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-16.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="rubios"><img src="trabajo-17.jpg" alt="Rubio de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="color"><img src="trabajo-19.jpg" alt="Color de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-22.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="rubios"><img src="trabajo-33.jpg" alt="Rubio de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="color"><img src="trabajo-39.jpg" alt="Color de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="rizos"><img src="maps_03.jpg" alt="Rizos de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-26.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="color"><img src="trabajo-14.jpg" alt="Color de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-28.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="color"><img src="trabajo-01.jpg" alt="Color de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="balayage"><img src="trabajo-13.jpg" alt="Balayage de Iván Osses" loading="lazy"></figure>
+      <figure data-cat="rizos"><img src="maps_02.jpg" alt="Rizos de Iván Osses" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -348,10 +371,10 @@
     <div class="f-top">
       <div class="f-brand">
         <a href="#inicio" class="logo"><img src="maps_01.jpg" alt=""><span class="logo-txt"><span class="logo-mark">Iván Osses <span>Hair Studio</span></span><span class="logo-sub">Peluquería · Algete</span></span></a>
-        <p>Peluquería en Algete. Corte, rizos, color y cuidado del cabello.</p>
+        <p>Peluquería en Algete. Balayage, rubios, color, cortes curly, bob y pixie y spa capilar.</p>
       </div>
       <div class="f-nav">
-        <div><h4>Navegación</h4><ul><li><a href="#nosotros">Nosotras</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#trabajos">El salón</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+        <div><h4>Navegación</h4><ul><li><a href="#nosotros">El estudio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#trabajos">Trabajos</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
         <div><h4>Visítanos</h4><ul><li>C. los Pazos, 2</li><li>Algete, Madrid</li><li><a href="tel:+34642723156">642 72 31 56</a></li></ul></div>
       </div>
     </div>
@@ -359,7 +382,7 @@
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox"><img src="" alt=""></div>
+<div class="lightbox" id="lightbox"><button class="lb-btn lb-prev" aria-label="Anterior">&#8249;</button><img src="" alt=""><button class="lb-btn lb-next" aria-label="Siguiente">&#8250;</button></div>
 <a href="https://wa.me/34642723156?text=Hola!%20He%20visto%20vuestra%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20en%20Iv%C3%A1n%20Osses%20Hair%20Studio" class="wa-float" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c2.6 1 2.6.7 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3ZM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8Zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.2 23.8l6.3-1.6a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5Z"/></svg></a>
 
 <script>
@@ -372,10 +395,15 @@
   document.querySelectorAll('#nav-links a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{threshold:.12});
   document.querySelectorAll('.reveal,.s-card,.t-card,.g-grid figure').forEach(el=>{el.classList.add('reveal');io.observe(el);});
-  const lb=document.getElementById('lightbox'), lbi=lb.querySelector('img');
-  document.querySelectorAll('.g-grid img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lbi.alt=i.alt;lb.classList.add('open');}));
+  const lb=document.getElementById('lightbox'), lbi=lb.querySelector('img'); let cur=0;
+  const vis=()=>[...document.querySelectorAll('.g-grid figure:not(.hide) img')];
+  const show=i=>{const v=vis(); cur=(i+v.length)%v.length; lbi.src=v[cur].src; lbi.alt=v[cur].alt;};
+  document.querySelectorAll('.g-grid img').forEach(i=>i.addEventListener('click',()=>{show(vis().indexOf(i));lb.classList.add('open');}));
+  lb.querySelector('.lb-prev').addEventListener('click',e=>{e.stopPropagation();show(cur-1);});
+  lb.querySelector('.lb-next').addEventListener('click',e=>{e.stopPropagation();show(cur+1);});
   lb.addEventListener('click',()=>lb.classList.remove('open'));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.remove('open');setMenu(false);}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.remove('open');setMenu(false);} if(lb.classList.contains('open')){if(e.key==='ArrowLeft')show(cur-1); if(e.key==='ArrowRight')show(cur+1);}});
+  document.querySelectorAll('.g-filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.g-filters button').forEach(x=>x.classList.toggle('on',x===b)); const f=b.dataset.f; document.querySelectorAll('.g-grid figure').forEach(fg=>fg.classList.toggle('hide',f!=='todos'&&fg.dataset.cat!==f));}));
 </script>
 </body>
 </html>
